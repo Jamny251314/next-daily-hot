@@ -30,7 +30,7 @@
 - 🎨 支持明暗主题切换
 - 📱 响应式设计，适配移动端
 - 🔍 SEO 优化，搜索友好
-- 🧩 模块化架构，新增一个榜单只需两步
+- 🧩 模块化架构，新增一个榜单只需三步（配置 / API / 落地页内容）
 
 ### 🛠️ 本地开发
 
@@ -83,6 +83,17 @@ http://localhost:3000
 站点部署在腾讯云 **EdgeOne Makers**：控制台导入 GitHub 仓库后零配置识别 Next.js 构建，推送到 `main` 即自动发布生产；也可用 `edgeone` CLI 本地部署。
 
 默认使用仓库内已提交的 `.env` 构建；仅当需自定义站点信息或缓存窗口时，才在 **EdgeOne Makers 控制台 → 项目设置 → 环境变量** 中覆盖配置。环境变量参考：[.env](./.env)
+
+### 🤝 参与贡献
+
+欢迎任何形式的贡献：新平台数据源、界面改进、文档完善…… 提 PR 前请读 [CONTRIBUTING.md](./CONTRIBUTING.md)，提交信息遵循 Conventional Commits（AI 参与的提交见 [AGENTS.md](./AGENTS.md) 的 trailer 约定）。
+
+- 🐞 缺陷反馈 → [Bug report](https://github.com/baiwumm/daily-trending/issues/new?template=bug_report.yml)
+- 💬 使用与部署疑问 → [Discussions Q&A](https://github.com/baiwumm/daily-trending/discussions/categories/q-a)
+- 💡 功能建议 → [Ideas](https://github.com/baiwumm/daily-trending/discussions/categories/ideas)
+- 🔒 安全漏洞 → [私密报告](https://github.com/baiwumm/daily-trending/security/advisories/new)，勿公开披露
+
+自部署成功的展示欢迎发到 [Show and tell](https://github.com/baiwumm/daily-trending/discussions/categories/show-and-tell) 🙌
 
 ### ⭐ 支持项目
 <div align="center">
